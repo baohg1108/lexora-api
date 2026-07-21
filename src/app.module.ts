@@ -5,6 +5,7 @@ import databaseConfig from './configs/database.config';
 import { TypeOrmModule } from '@nestjs/typeorm';
 import { ConfigService } from '@nestjs/config';
 import { TypeOrmModuleOptions } from '@nestjs/typeorm';
+import { UsersModule } from './modules/users/users.module';
 
 @Module({
   imports: [
@@ -23,6 +24,7 @@ import { TypeOrmModuleOptions } from '@nestjs/typeorm';
         return dbConfig;
       },
     }),
+    UsersModule,
   ],
 })
 export class AppModule {}
